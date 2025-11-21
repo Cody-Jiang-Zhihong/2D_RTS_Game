@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Simple 2D RTS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="top-bar">
+                <div id="resources">
+                    <span class="resource-icon minerals">💎</span> <span id="minerals-count">500</span>
+                    <span class="resource-icon supply">⚡</span> <span id="supply-count">0/10</span>
+                </div>
+            </div>
+
+            <!-- Game Status Overlay -->
+            <div id="game-status"
+                style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 48px; font-weight: bold; color: white; pointer-events: none; text-shadow: 2px 2px 4px #000; text-align: center;">
+            </div>
+
+            <div id="bottom-bar">
+                <div id="minimap-container">
+                    <canvas id="minimap" width="200" height="200"></canvas>
+                </div>
+                <div id="unit-info">
+                    <div id="selection-name">No Selection</div>
+                    <div id="selection-stats"></div>
+                </div>
+                <div id="command-card">
+                    <!-- Action buttons will go here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="game_bundle.js"></script>
+</body>
+
+</html>
